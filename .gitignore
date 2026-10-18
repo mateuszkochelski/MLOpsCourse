@@ -167,6 +167,9 @@ homework2/data/
 homework2/.tmp/
 link.txt
 lab3/data/*
+homework4/images/*
+!homework4/images/metadata
+!homework4/images/paths.csv
 homework3/data/1.parquet
 
 # Spyder project settings

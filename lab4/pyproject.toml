@@ -1,0 +1,15 @@
+[project]
+name = "lab4"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "datasets",
+    "numpy",
+    "pgvector>=0.5.1",
+    "psycopg>=3.3.6",
+    "sentence-transformers",
+    "sqlalchemy>=2.1.5",
+    "tqdm",
+]
