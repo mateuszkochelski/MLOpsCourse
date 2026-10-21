@@ -237,3 +237,5 @@ __marimo__/
 
 *.model
 .DS_STORE
+
+lab5/remote_data
