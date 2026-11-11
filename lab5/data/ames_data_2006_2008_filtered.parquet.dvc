@@ -1,0 +1,5 @@
+outs:
+- md5: 5ec6233b875f785a7e2abaaae33d6c99
+  size: 150155
+  hash: md5
+  path: ames_data_2006_2008_filtered.parquet
