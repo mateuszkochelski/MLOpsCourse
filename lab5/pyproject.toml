@@ -4,19 +4,23 @@ version = "1.0.0"
 description = ""
 readme = "README.md"
 
-requires-python = "==3.11.*"
+requires-python = "==3.13.*"
 
 dependencies = [
     "click",
     "dvc",
     "feature-engine",
     "jupyter",
-    "mlflow",
+    "mlflow>=3",
     "numpy",
+    "optuna",
     "pandas",
     "pyarrow",
+    "pyyaml",
     "ruff",
     "scikit-learn",
+    "scipy>=1.17.1",
+    "tabm",
     "torch",
 ]
 

@@ -239,3 +239,7 @@ __marimo__/
 .DS_STORE
 
 lab5/remote_data
+lab5/mlflow-data/mlflow.db
+lab5/mlflow-data/mlflow-artifacts/
+lab5/mlflow-data/mlruns/
+lab5/mlflow-data/artifacts
