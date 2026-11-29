@@ -243,3 +243,11 @@ lab5/mlflow-data/mlflow.db
 lab5/mlflow-data/mlflow-artifacts/
 lab5/mlflow-data/mlruns/
 lab5/mlflow-data/artifacts
+
+lab6/mlruns/**
+lab6/banking_model
+lab6/finetuned_model
+
+*.onnx
+*.onnx.data
+
