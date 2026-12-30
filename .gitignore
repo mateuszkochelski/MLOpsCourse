@@ -32,6 +32,11 @@ MANIFEST
 *.manifest
 *.spec
 
+.terraform
+.terraform.lock.hcl
+
+*.tfvars
+
 # Installer logs
 pip-log.txt
 pip-delete-this-directory.txt
